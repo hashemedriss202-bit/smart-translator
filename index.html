@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>مترجم ذكي</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>🌍 مترجم ذكي</h2>
+
+    <textarea id="inputText" placeholder="اكتب النص هنا..."></textarea>
+
+    <div class="row">
+        <select id="lang">
+            <option value="en">English</option>
+            <option value="ar">العربية</option>
+        </select>
+
+        <button onclick="swapLang()">🔁</button>
+    </div>
+
+    <button onclick="translateText()">ترجمة</button>
+
+    <textarea id="outputText" placeholder="الترجمة تظهر هنا..." readonly></textarea>
+
+    <div class="buttons">
+        <button onclick="speakText('input')">🔊 نطق النص</button>
+        <button onclick="speakText('output')">🔊 نطق الترجمة</button>
+    </div>
+
+    <div class="buttons">
+        <button onclick="saveTranslation()">💾 حفظ</button>
+        <button onclick="loadTranslation()">📂 آخر ترجمة</button>
+        <button onclick="toggleDarkMode()">🌙 / ☀️</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
